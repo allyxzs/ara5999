@@ -1,0 +1,5 @@
+config/repos.json
+data/*.json
+*.log
+.env
+.DS_Store

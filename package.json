@@ -1,0 +1,9 @@
+{
+  "name": "ara-5999-reposyncer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daemon leve para espelhamento assíncrono de repositórios Git",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/server.js", "sync": "node src/cli.js sync", "install-hook": "node src/cli.js install-hook", "validate-config": "node src/cli.js validate" }
+}

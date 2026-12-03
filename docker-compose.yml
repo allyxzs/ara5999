@@ -1,0 +1,11 @@
+services:
+  reposyncer:
+    build: .
+    container_name: ara-5999-reposyncer
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - ./config/repos.json:/app/config/repos.json:ro
+      - ./data:/app/data
+      - /srv/git:/srv/git:ro

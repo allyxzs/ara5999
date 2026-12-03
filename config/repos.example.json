@@ -1,0 +1,16 @@
+{
+  "repositories": [
+    {
+      "id": "site-principal",
+      "name": "Site principal",
+      "source": "ssh://git@nas.local/repos/site.git",
+      "targets": [
+        { "name": "GitHub", "url": "git@github.com:usuario/site.git" },
+        { "name": "GitLab", "url": "git@gitlab.com:usuario/site.git" },
+        { "name": "Codeberg", "url": "git@codeberg.org:usuario/site.git" },
+        { "name": "NAS secundário", "url": "ssh://git@nas-backup.local/repos/site.git" }
+      ],
+      "hookToken": "troque-por-um-segredo-longo"
+    }
+  ]
+}
